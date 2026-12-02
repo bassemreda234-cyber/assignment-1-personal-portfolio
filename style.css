@@ -1,0 +1,206 @@
+.intro{
+    background-color: rgb(0, 76, 147);
+    border: none;
+    border-radius: 30px;
+    width: 70%;
+    margin: 0 auto 20px auto;
+    text-align: center ;
+    padding: 20px;
+    color: azure;
+    
+}
+.About{
+    background-color: rgba(255, 255, 255, 0.884);
+    width: 10%;
+    border: 1px solid rgba(225,255,255,0.3);   
+    border-radius: 50px;
+    color: #ffffff;
+    margin: 10px;
+    padding: 8px 20px;
+    display: inline-block;
+}
+.nav-btn{
+    color: azure;
+}
+.Skills{
+    background-color: rgba(255, 255, 255, 0.12);
+    width: 10%;
+    border: 1px solid rgba(225,255,255,0.3);   
+    border-radius: 50px;
+    color: #ffffff;
+    margin: 10px;
+    padding: 8px 20px;
+    display: inline-block;
+}
+.Experience{
+    background-color: rgba(255, 255, 255, 0.12);
+    width: 10%;
+    border: 1px solid rgba(225,255,255,0.3);   
+    border-radius: 50px;
+    color: #ffffff;
+    margin: 10px;
+    padding: 8px 20px;
+    display: inline-block;
+}
+.Contact{
+    background-color: rgba(255, 255, 255, 0.12);
+    width: 10%;
+    border: 1px solid rgba(225,255,255,0.3);   
+    border-radius: 50px;
+    color: #ffffff;
+    margin: 10px;
+    padding: 8px 20px;
+    display: inline-block;
+}
+.about{
+   background-color: rgba(239, 239, 239, 0.744);
+    border: none;
+    border-radius: 30px;
+    width: 70%;
+    margin: 0 auto 20px auto;
+    text-align: left ;
+    padding: 20px;
+    color: rgb(0, 76, 147); 
+}
+.about img{
+    width: 100px;
+    height: 100px;
+    border: none;
+    border-radius: 50px;
+    object-fit: cover;
+}
+.about p{
+    padding: 20px;
+    color: rgb(6, 6, 6);
+}
+.about span{
+    color: rgb(1, 117, 225);
+}
+.about button{
+    background-color:rgb(0, 76, 147);
+    border: none;
+    border-radius: 50px;
+    color: azure;
+    padding: 10px;
+}
+.skills{
+  background-color: rgba(239, 239, 239, 0.744);
+    border: none;
+    border-radius: 30px;
+    width: 70%;
+    margin: 0 auto 20px auto;
+    text-align: left ;
+    padding: 20px;
+    color: rgb(0, 76, 147);  
+}
+.skills h1{
+    color: rgb(0, 76, 147);
+}
+.skills p{
+    color: black;
+}
+.skills table{
+    border-spacing: 16px 0;
+}
+.skills td{
+    background-color: rgba(201, 199, 199, 0.516);
+    border: none;
+    border-radius: 30px;
+    width: 21%;
+    margin-right: 10px;
+    text-align: left ;
+    padding: 10px;
+    color: rgb(0, 76, 147);
+    float: left;
+}
+.eexperience{
+    background-color: rgba(239, 239, 239, 0.744);
+    border: none;
+    border-radius: 30px;
+    width: 69% ;
+    margin-left: 150px ;
+    text-align: left ;
+    padding: 30px;
+    color: rgb(0, 76, 147);  
+    
+}
+.Taable{
+    background-color: rgba(138, 135, 135, 0.162);
+    border-left: 5px solid blue;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 24px auto;
+}
+.Taable img{
+width: 100px;
+    height: 100px;
+    border: none;
+    border-radius: 50px;
+    object-fit: cover;
+}
+#senior{
+color: rgb(10, 10, 10);
+font-size: 20px;
+margin: 0 auto;
+}
+#tech{
+color: rgb(0, 76, 147);
+font-size: 15px;
+}
+#present{
+color: rgb(8, 8, 8);
+font-size: 15px;
+}
+#develop{
+color: rgb(69, 67, 67);
+font-size: 15px;
+}
+.Taable{
+    background-color: rgba(138, 135, 135, 0.162);
+    border-left: 5px solid blue;
+    border-radius: 30px;
+    padding: 10px;
+    margin: 24 auto;
+}
+.Taable img{
+width: 100px;
+    height: 100px;
+    border: none;
+    border-radius: 50px;
+    object-fit: cover;
+}
+#senior{
+color: rgb(10, 10, 10);
+font-size: 20px;
+margin: 0 auto;
+}
+#tech{
+color: rgb(0, 76, 147);
+font-size: 15px;
+}
+#present{
+color: rgb(8, 8, 8);
+font-size: 15px;
+}
+#develop{
+color: rgb(69, 67, 67);
+font-size: 15px;
+}
+.con{
+    background-color: rgb(0, 76, 147);
+    border: none;
+    border-radius: 30px;
+    width: 70%;
+    margin: 0 auto 20px auto;
+    text-align: left ;
+    padding: 20px;
+    color: azure;
+}
+.con button{
+    background-color:rgb(0, 76, 147);
+    border: 2px solid lightcyan;
+    border-radius: 50px;
+    color: azure;
+    padding: 10px;
+}
+
